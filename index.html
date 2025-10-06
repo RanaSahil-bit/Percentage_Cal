@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let obtmarks =prompt("Enter your  ObtainMarks")
+        let totalmarks =prompt("Enter Your TotalMarks")
+        obtmarks=Number(obtmarks);
+        totalmarks=Number(totalmarks);
+        let percentage=(obtmarks/totalmarks)*100
+        if (percentage>=90){
+            alert("Grade A*");
+        }
+        else if(percentage>=80){
+            alert("Grade B");
+        }
+        else if(percentage>=60){
+            alert("Grade C")
+        }
+        else{
+            alert("You are fail");
+        }
+        alert(percentage);
+    </script>
+    
+</body>
+</html>
